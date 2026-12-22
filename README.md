@@ -2,7 +2,7 @@
 
 **India ke apps andar se kaise kaam karte hain: system design, Hinglish mein, 60 seconds mein.**
 
-Every episode is a short Instagram reel plus full notes here: the system diagram, each step explained, a glossary, the complete Hinglish script and sources.
+Every episode is a short Instagram reel plus full notes here: the system diagram, each step explained, a glossary and sources.
 
 📲 Instagram: [@backendunboxed](https://www.instagram.com/backendunboxed/)
 

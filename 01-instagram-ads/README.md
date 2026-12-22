@@ -132,33 +132,7 @@ You saw the ad and paused on it. **That's a new event**, and it goes straight ba
 
 ---
 
-## 6. Full Hinglish script
-
-| # | Scene | Voiceover |
-|---|---|---|
-| 1 | Hook | Dost se shoes ki baat ki… aur agle hi pal, Instagram pe shoes ka ad? |
-| 2 | Myth | Mic se suna? 17,000 apps ki study mein ek bhi app chupke se mic on karta nahi mila. |
-| 3 | Turn | Zaroorat hi nahi hai. System dekho. |
-| 4 | ① Events | Step one: events. Shoe reel pe tum teen second ruke. App ne turant event bheja: watch time, shoes. |
-| 5 | ② Pixel | Phir shopping site pe shoes dekhe. Wahan Meta ka pixel laga hai. Woh bhi event bhejta hai. |
-| 6 | ③ Profile | Yeh saare events pipeline se hokar tumhari profile update karte hain. Interest: running shoes, high. |
-| 7 | ④ Advertiser | Udhar shoe brand ne campaign banaya: mujhe running shoes waale log chahiye. |
-| 8 | ⑤ Retrieve | Tumne app khola. Milliseconds mein hazaaron ads chune gaye. |
-| 9 | ⑤ Rank | ML model ne predict kiya, tum kis pe click karoge. |
-| 10 | ⑤ Auction | Phir auction: bid, prediction aur ad quality milake, jo jeeta, wahi ad tumhe dikha. |
-| 11 | ⑥ Loop | Tumne ad dekha, ruke… woh bhi naya event. Loop chalta rehta hai. |
-| 12 | Payoff | Matlab baat karne se pehle hi tum signals de chuke the. Phone tumhari baatein nahi sunta… tumhari harkatein dekhta hai. |
-| 13 | Next | Kal: FASTag bina battery ke, toll se baat kaise karta hai? Follow karo. |
-
-### Accuracy notes
-- *"ek bhi app … nahi mila"* means none was **found**; the study can't prove it never happens.
-- The auction line names the three inputs Meta has published but gives no formula, because none is public.
-- *"Hazaaron ads"* and *"milliseconds"* describe how large ad systems work in general; they aren't official Meta numbers.
-- The pixel sends an **event**; the reel doesn't claim Meta learns your name from it.
-
----
-
-## 7. Sources
+## 6. Sources
 
 - [Is your smartphone spying on you? (Northeastern University, 2018)](https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/)
 - [Panoptispy presentation (FTC PrivacyCon 2019, PDF)](https://www.ftc.gov/system/files/documents/public_events/1415032/privacycon2019_elleen_pan.pdf)
@@ -167,13 +141,5 @@ You saw the ad and paused on it. **That's a new event**, and it goes straight ba
 - [Better personalization and changes to controls for your activity from other businesses (Meta newsroom, June 2026)](https://about.fb.com/news/2026/06/better-personalization-and-changes-to-controls-for-your-activity-from-other-businesses/)
 
 ---
-
-## How this reel was made
-
-- **Animation:** [HyperFrames](https://hyperframes.heygen.com/) (HTML + GSAP → video), 1080×1920 at 30 fps
-- **Voice:** Google Gemini text-to-speech (AI voice, Hinglish)
-- **Music:** original procedural bed, made in Python
-- **Sound effects:** Pixabay (Pixabay Content License)
-- No Instagram or Meta logos are used. Brand names appear only to explain how the system works.
 
 *Backend Unboxed is an independent educational series and is not affiliated with Meta or Instagram.*
