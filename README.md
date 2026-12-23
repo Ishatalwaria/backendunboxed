@@ -11,7 +11,10 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | # | Topic | Question | Notes |
 |---|---|---|---|
 | 01 | Instagram Ads | Kya Instagram tumhari baatein sunta hai? | [Read →](01-instagram-ads/) |
-| 02 | FASTag | FASTag bina battery ke toll se baat kaise karta hai? | *coming soon* |
+| 02 | FASTag | FASTag bina battery ke toll se baat kaise karta hai? | [Read →](02-fastag/) |
+| 03 | UPI | UPI payment 2 second mein kaise hota hai? | [Read →](03-upi/) |
+| 04 | Hotstar | IPL final: crores ek saath live, Hotstar sambhalta kaise hai? | [Read →](04-hotstar/) |
+| 05 | Soundbox | Dukaan ka dabba kaise jaanta hai paise aa gaye? | [Read →](05-soundbox/) |
 
 ---
 
