@@ -15,6 +15,8 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 03 | UPI | UPI payment 2 second mein kaise hota hai? | [Read →](03-upi/) |
 | 04 | Hotstar | IPL final: crores ek saath live, Hotstar sambhalta kaise hai? | [Read →](04-hotstar/) |
 | 05 | Soundbox | Dukaan ka dabba kaise jaanta hai paise aa gaye? | [Read →](05-soundbox/) |
+| 06 | Card Payment | Card tap… beech mein chaar companiyan. Kaun kaun? | [Read →](06-card-payment/) |
+| 07 | Aadhaar + DigiLocker | Verify ek-do second mein… par data kahan hai? | [Read →](07-aadhaar-digilocker/) |
 
 ---
 
