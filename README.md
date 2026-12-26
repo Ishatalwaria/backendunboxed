@@ -17,6 +17,9 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 05 | Soundbox | Dukaan ka dabba kaise jaanta hai paise aa gaye? | [Read →](05-soundbox/) |
 | 06 | Card Payment | Card tap… beech mein chaar companiyan. Kaun kaun? | [Read →](06-card-payment/) |
 | 07 | Aadhaar + DigiLocker | Verify ek-do second mein… par data kahan hai? | [Read →](07-aadhaar-digilocker/) |
+| 08 | CAPTCHA | Robot ho ya insaan, website ko kaise pata? | [Read →](08-captcha/) |
+| 09 | OTP | OTP 3 second mein kaise aata hai? | [Read →](09-otp/) |
+| 10 | WhatsApp | WhatsApp bhi tumhara message nahi padh sakta? | [Read →](10-whatsapp/) |
 
 ---
 
