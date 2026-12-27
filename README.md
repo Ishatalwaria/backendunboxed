@@ -20,6 +20,9 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 08 | CAPTCHA | Robot ho ya insaan, website ko kaise pata? | [Read →](08-captcha/) |
 | 09 | OTP | OTP 3 second mein kaise aata hai? | [Read →](09-otp/) |
 | 10 | WhatsApp | WhatsApp bhi tumhara message nahi padh sakta? | [Read →](10-whatsapp/) |
+| 11 | google.com | Enter dabaya, 100ms mein kya-kya hua? | [Read →](11-google-com/) |
+| 12 | Login with Google | Password diya hi nahi, login kaise hua? | [Read →](12-login-with-google/) |
+| 13 | Google Search | Google ke paas internet ki copy hai? | [Read →](13-google-search/) |
 
 ---
 
