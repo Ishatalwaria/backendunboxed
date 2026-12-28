@@ -23,6 +23,8 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 11 | google.com | Enter dabaya, 100ms mein kya-kya hua? | [Read →](11-google-com/) |
 | 12 | Login with Google | Password diya hi nahi, login kaise hua? | [Read →](12-login-with-google/) |
 | 13 | Google Search | Google ke paas internet ki copy hai? | [Read →](13-google-search/) |
+| 14 | URL Shortener | India Gate ka link itna lamba… share kiya toh chhota? | [Read →](14-url-shortener/) |
+| 15 | YouTube | Net slow hua, video 144p. Ye magic kaise? | [Read →](15-youtube-quality/) |
 
 ---
 
