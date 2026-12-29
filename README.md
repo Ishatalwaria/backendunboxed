@@ -25,6 +25,7 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 13 | Google Search | Google ke paas internet ki copy hai? | [Read →](13-google-search/) |
 | 14 | URL Shortener | India Gate ka link itna lamba… share kiya toh chhota? | [Read →](14-url-shortener/) |
 | 15 | YouTube | Net slow hua, video 144p. Ye magic kaise? | [Read →](15-youtube-quality/) |
+| 16 | BookMyShow | Seat select ki… kisi aur ko kyun nahi mili? | [Read →](16-bookmyshow-seat-lock/) |
 
 ---
 
