@@ -26,6 +26,7 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 14 | URL Shortener | India Gate ka link itna lamba… share kiya toh chhota? | [Read →](14-url-shortener/) |
 | 15 | YouTube | Net slow hua, video 144p. Ye magic kaise? | [Read →](15-youtube-quality/) |
 | 16 | BookMyShow | Seat select ki… kisi aur ko kyun nahi mili? | [Read →](16-bookmyshow-seat-lock/) |
+| 17 | Ola / Uber | Ek second mein nearest driver kaise mila? | [Read →](17-ola-uber-nearest-driver/) |
 
 ---
 
