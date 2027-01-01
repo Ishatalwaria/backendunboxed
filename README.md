@@ -28,6 +28,7 @@ Every episode is a short Instagram reel plus full notes here: the system diagram
 | 16 | BookMyShow | Seat select ki… kisi aur ko kyun nahi mili? | [Read →](16-bookmyshow-seat-lock/) |
 | 17 | Ola / Uber | Ek second mein nearest driver kaise mila? | [Read →](17-ola-uber-nearest-driver/) |
 | 18 | Zomato | 31 December, raat 8 baje. Order kitchen se pehle kahan jaata hai? | [Read →](18-zomato-new-year/) |
+| 19 | Ola / Uber fare | Same cab, same route. iPhone pe zyada kiraya? | [Read →](19-iphone-android-fare/) |
 
 ---
 
